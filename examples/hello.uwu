@@ -1,0 +1,9 @@
+fn Main () {
+	
+}
+
+fn Draw() {
+	canv = canvas.createWindow(100, 200, "Hello Wolrd")
+	ctx = canv.getContext()
+	ctx.drawRect(20, 20, 10, 10)
+}
