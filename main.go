@@ -8,9 +8,9 @@ import "strings"
 import "time"
 import "path/filepath"
 
-import "uwuscript/interpreter"
-import "uwuscript/parser"
-import "uwuscript/tokenizer"
+import "uwu/interpreter"
+import "uwu/parser"
+import "uwu/tokenizer"
 
 
 // Show the source line and position of a parser or interpreter error

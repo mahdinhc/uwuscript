@@ -1,4 +1,4 @@
-module uwuscript
+module uwu
 
 go 1.19
 

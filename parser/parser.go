@@ -9,7 +9,7 @@ import (
 	"fmt"
 	"strconv"
 
-	. "uwuscript/tokenizer"
+	. "uwu/tokenizer"
 )
 
 // Error is the error type returned by ParseExpression and ParseProgram when

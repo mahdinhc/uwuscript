@@ -13,8 +13,8 @@ import (
 	"os/exec"
 	"bufio"
 	"path/filepath"
-	"uwuscript/parser"
-	. "uwuscript/tokenizer"
+	"uwu/parser"
+	. "uwu/tokenizer"
 )
 
 import "github.com/mattn/go-colorable"

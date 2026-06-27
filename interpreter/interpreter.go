@@ -6,8 +6,8 @@ import (
 	"os"
 	"strings"
 	"path/filepath"
-	"uwuscript/parser"
-	. "uwuscript/tokenizer"
+	"uwu/parser"
+	. "uwu/tokenizer"
 )
 
 type Value interface{}

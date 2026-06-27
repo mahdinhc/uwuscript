@@ -5,7 +5,7 @@ package interpreter
 import (
 	"fmt"
 
-	. "uwuscript/tokenizer"
+	. "uwu/tokenizer"
 )
 
 // Error is the error type returned by Evaluate and Execute. Each error holds

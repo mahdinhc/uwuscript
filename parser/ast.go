@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"strings"
 
-	. "uwuscript/tokenizer"
+	. "uwu/tokenizer"
 )
 
 type Program struct {
